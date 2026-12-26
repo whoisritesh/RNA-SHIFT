@@ -1,0 +1,271 @@
+id,family,length,site_type,pos,mutation,ddg_kcal_mol,rnafold_jd,rnafold_label,cnn_jd,cnn_label,cnn_disrupted,cnn_new
+16S_rRNA-A.fulgidus_domain1,16S_rRNA,512,paired,252,G253C,2.1,0.086,Local structural alteration,0.0458,Extensive structural rearrangement,4,2
+16S_rRNA-A.fulgidus_domain1,16S_rRNA,512,unpaired,258,C259G,0.0,0.0,No detected structural change,0.0078,No detected structural change,1,0
+16S_rRNA-A.fulgidus_domain2,16S_rRNA,359,paired,178,G179C,5.4,0.6384,Extensive structural rearrangement,0.1579,Extensive structural rearrangement,7,5
+16S_rRNA-A.fulgidus_domain2,16S_rRNA,359,unpaired,183,G184C,-0.3,0.0083,No detected structural change,0.0541,Extensive structural rearrangement,1,3
+16S_rRNA-A.fulgidus_domain3,16S_rRNA,488,paired,240,U241G,4.1,0.3228,Extensive structural rearrangement,0.2137,Extensive structural rearrangement,15,10
+16S_rRNA-A.fulgidus_domain3,16S_rRNA,488,unpaired,257,C258G,0.2,0.4976,Extensive structural rearrangement,0.0541,Extensive structural rearrangement,2,4
+16S_rRNA-A.fulgidus_domain4,16S_rRNA,133,paired,61,G62C,4.0,0.2453,Local structural alteration,0.2727,Extensive structural rearrangement,7,8
+16S_rRNA-A.fulgidus_domain4,16S_rRNA,133,unpaired,84,A85C,0.0,0.0,No detected structural change,0.14,Local structural alteration,4,3
+16S_rRNA-A.pyrophilus_domain2,16S_rRNA,250,paired,117,U118G,1.6,0.0123,No detected structural change,0.284,Extensive structural rearrangement,13,10
+16S_rRNA-A.pyrophilus_domain2,16S_rRNA,250,unpaired,135,A136C,0.0,0.0,No detected structural change,0.1111,Extensive structural rearrangement,7,1
+16S_rRNA-A.pyrophilus_domain4,16S_rRNA,137,paired,66,G67C,5.2,0.1667,Local structural alteration,0.1923,Local structural alteration,8,2
+16S_rRNA-A.pyrophilus_domain4,16S_rRNA,137,unpaired,77,C78G,-4.5,0.0222,No detected structural change,0.0588,Local structural alteration,2,1
+16S_rRNA-B.burgdorferi_domain2,16S_rRNA,349,paired,170,C171G,-0.1,0.4545,Extensive structural rearrangement,0.1408,Extensive structural rearrangement,4,6
+16S_rRNA-B.burgdorferi_domain2,16S_rRNA,349,unpaired,177,G178C,-2.3,0.0179,Local structural alteration,0.0597,Extensive structural rearrangement,2,2
+16S_rRNA-B.burgdorferi_domain3,16S_rRNA,485,paired,232,U233G,1.6,0.3388,Extensive structural rearrangement,0.1298,Extensive structural rearrangement,14,3
+16S_rRNA-B.burgdorferi_domain3,16S_rRNA,485,unpaired,260,A261C,-1.6,0.0696,Local structural alteration,0.0233,Local structural alteration,2,1
+16S_rRNA-B.burgdorferi_domain4,16S_rRNA,147,paired,72,A73C,-0.2,0.2308,Local structural alteration,0.375,Extensive structural rearrangement,7,2
+16S_rRNA-B.burgdorferi_domain4,16S_rRNA,147,unpaired,75,U76G,0.2,0.2308,Local structural alteration,0.125,Local structural alteration,1,2
+16S_rRNA-B.subtilis_domain2,16S_rRNA,355,paired,177,C178G,0.5,0.0826,Local structural alteration,0.0345,Extensive structural rearrangement,2,2
+16S_rRNA-B.subtilis_domain2,16S_rRNA,355,unpaired,181,G182C,-0.3,0.042,Local structural alteration,0.0427,Extensive structural rearrangement,2,3
+16S_rRNA-B.subtilis_domain3,16S_rRNA,483,paired,234,C235G,1.8,0.3315,Extensive structural rearrangement,0.12,Local structural alteration,14,4
+16S_rRNA-B.subtilis_domain3,16S_rRNA,483,unpaired,255,A256C,0.0,0.0,No detected structural change,0.0272,Extensive structural rearrangement,3,1
+16S_rRNA-B.subtilis_domain4,16S_rRNA,148,paired,69,C70G,0.0,0.2157,Local structural alteration,0.0893,Local structural alteration,4,1
+16S_rRNA-B.subtilis_domain4,16S_rRNA,148,unpaired,85,G86C,1.3,0.0,No detected structural change,0.0893,Extensive structural rearrangement,4,1
+16S_rRNA-C.elegans_domain1,16S_rRNA,173,paired,107,C108G,-4.6,0.4688,Extensive structural rearrangement,0.2,Local structural alteration,3,0
+16S_rRNA-C.elegans_domain1,16S_rRNA,173,unpaired,72,U73G,-2.5,0.6667,Extensive structural rearrangement,0.0625,Extensive structural rearrangement,0,1
+16S_rRNA-C.elegans_domain2,16S_rRNA,162,paired,54,U55G,-1.1,0.3922,Extensive structural rearrangement,0.5238,Extensive structural rearrangement,7,4
+16S_rRNA-C.elegans_domain2,16S_rRNA,162,unpaired,103,U104G,-0.2,0.0476,Local structural alteration,0.25,Extensive structural rearrangement,2,3
+16S_rRNA-C.elegans_domain3,16S_rRNA,290,paired,110,G111C,4.0,0.8224,Extensive structural rearrangement,0.25,Extensive structural rearrangement,1,6
+16S_rRNA-C.elegans_domain3,16S_rRNA,290,unpaired,165,A166C,1.7,0.6907,Extensive structural rearrangement,0.3182,Extensive structural rearrangement,7,0
+23S_rRNA-B.subtilis_domain3,23S_rRNA,377,paired,181,G182C,0.2,0.119,Local structural alteration,0.1231,Extensive structural rearrangement,5,3
+23S_rRNA-B.subtilis_domain3,23S_rRNA,377,unpaired,190,U191G,0.0,0.0,No detected structural change,0.1791,Extensive structural rearrangement,7,5
+23S_rRNA-B.subtilis_domain4,23S_rRNA,348,paired,177,G178C,0.8,0.0,No detected structural change,0.1633,Extensive structural rearrangement,0,8
+23S_rRNA-B.subtilis_domain4,23S_rRNA,348,unpaired,171,U172G,1.0,0.3438,Extensive structural rearrangement,0.0238,No detected structural change,0,1
+23S_rRNA-B.subtilis_domain6,23S_rRNA,258,paired,131,C132G,-0.5,0.4314,Extensive structural rearrangement,0.5143,Extensive structural rearrangement,10,8
+23S_rRNA-B.subtilis_domain6,23S_rRNA,258,unpaired,127,U128G,0.0,0.0,No detected structural change,0.1852,Local structural alteration,5,0
+23S_rRNA-E.coli_domain3,23S_rRNA,372,paired,187,C188G,-1.5,0.3139,Extensive structural rearrangement,0.2264,Extensive structural rearrangement,9,3
+23S_rRNA-E.coli_domain3,23S_rRNA,372,unpaired,185,U186G,-3.9,0.0339,Local structural alteration,0.1154,Extensive structural rearrangement,4,2
+23S_rRNA-E.coli_domain4,23S_rRNA,364,paired,186,C187G,0.3,0.4667,Extensive structural rearrangement,0.1528,Extensive structural rearrangement,7,4
+23S_rRNA-E.coli_domain4,23S_rRNA,364,unpaired,171,U172G,0.3,0.6818,Extensive structural rearrangement,0.1884,Extensive structural rearrangement,12,1
+23S_rRNA-E.coli_domain6,23S_rRNA,262,paired,130,G131C,3.4,0.3263,Extensive structural rearrangement,0.0889,Local structural alteration,4,0
+23S_rRNA-E.coli_domain6,23S_rRNA,262,unpaired,135,A136C,0.0,0.0,No detected structural change,0.0889,Local structural alteration,4,0
+23S_rRNA-H.pylori_domain3,23S_rRNA,380,paired,188,C189G,2.1,0.0435,Local structural alteration,0.0,No detected structural change,0,0
+23S_rRNA-H.pylori_domain3,23S_rRNA,380,unpaired,200,C201G,-1.2,0.0,No detected structural change,0.0,No detected structural change,0,0
+23S_rRNA-H.pylori_domain4,23S_rRNA,337,paired,169,C170G,0.3,0.585,Extensive structural rearrangement,0.0492,Extensive structural rearrangement,2,1
+23S_rRNA-H.pylori_domain4,23S_rRNA,337,unpaired,163,G164C,-1.4,0.1901,Extensive structural rearrangement,0.0167,No detected structural change,1,0
+23S_rRNA-H.pylori_domain6,23S_rRNA,242,paired,113,G114C,1.0,0.1519,Local structural alteration,0.0588,Extensive structural rearrangement,1,2
+23S_rRNA-H.pylori_domain6,23S_rRNA,242,unpaired,124,C125G,0.0,0.0,No detected structural change,0.2586,Extensive structural rearrangement,6,9
+23S_rRNA-S.aureus_domain3,23S_rRNA,379,paired,194,C195G,4.1,0.0085,No detected structural change,0.1552,Local structural alteration,7,2
+23S_rRNA-S.aureus_domain3,23S_rRNA,379,unpaired,188,G189C,0.0,0.0,No detected structural change,0.0517,Local structural alteration,1,2
+23S_rRNA-S.aureus_domain4,23S_rRNA,347,paired,173,C174G,-0.4,0.187,Extensive structural rearrangement,0.0303,Local structural alteration,1,1
+23S_rRNA-S.aureus_domain4,23S_rRNA,347,unpaired,174,C175G,-4.7,0.009,No detected structural change,0.0154,No detected structural change,1,0
+23S_rRNA-S.aureus_domain6,23S_rRNA,255,paired,130,G131C,1.2,0.383,Extensive structural rearrangement,0.4364,Extensive structural rearrangement,10,14
+23S_rRNA-S.aureus_domain6,23S_rRNA,255,unpaired,126,C127G,0.0,0.0,No detected structural change,0.0682,Local structural alteration,0,3
+23S_rRNA-T.thermophilus_domain3,23S_rRNA,373,paired,189,C190G,1.0,0.1654,Local structural alteration,0.1746,Extensive structural rearrangement,6,5
+23S_rRNA-T.thermophilus_domain3,23S_rRNA,373,unpaired,186,A187C,-0.9,0.0252,Local structural alteration,0.0345,Extensive structural rearrangement,2,0
+23S_rRNA-T.thermophilus_domain4,23S_rRNA,339,paired,170,U171G,0.5,0.4965,Extensive structural rearrangement,0.122,Extensive structural rearrangement,4,6
+23S_rRNA-T.thermophilus_domain4,23S_rRNA,339,unpaired,166,A167C,-0.5,0.3226,Extensive structural rearrangement,0.1,Extensive structural rearrangement,4,4
+23S_rRNA-T.thermophilus_domain6,23S_rRNA,260,paired,132,C133G,3.6,0.0118,No detected structural change,0.1053,Local structural alteration,5,1
+23S_rRNA-T.thermophilus_domain6,23S_rRNA,260,unpaired,128,U129G,0.0,0.0,No detected structural change,0.0508,Local structural alteration,0,3
+5S_rRNA-Acanthamoeba-castellanii-1,5S_rRNA,119,paired,64,G65C,1.2,0.0952,Local structural alteration,0.05,Local structural alteration,2,0
+5S_rRNA-Acanthamoeba-castellanii-1,5S_rRNA,119,unpaired,52,U53G,-1.5,0.1136,Local structural alteration,0.0,No detected structural change,0,0
+5S_rRNA-Acanthamoeba-castellanii-2,5S_rRNA,119,paired,64,G65C,0.1,0.0714,Local structural alteration,0.0769,Local structural alteration,2,1
+5S_rRNA-Acanthamoeba-castellanii-2,5S_rRNA,119,unpaired,52,U53G,-1.5,0.1136,Local structural alteration,0.0,No detected structural change,0,0
+5S_rRNA-Acetobacter-aceti-2,5S_rRNA,120,paired,68,C69G,-5.2,0.0263,No detected structural change,0.25,Local structural alteration,9,2
+5S_rRNA-Acetobacter-aceti-2,5S_rRNA,120,unpaired,53,C54G,-4.3,0.0263,No detected structural change,0.0889,Local structural alteration,1,3
+5S_rRNA-Acetobacter-sp.-1,5S_rRNA,119,paired,63,C64G,-1.2,0.6792,Extensive structural rearrangement,0.1087,Local structural alteration,4,1
+5S_rRNA-Acetobacter-sp.-1,5S_rRNA,119,unpaired,55,C56G,-4.1,0.1,Local structural alteration,0.0851,Local structural alteration,2,2
+5S_rRNA-Acheta-domesticus-1,5S_rRNA,120,paired,63,G64C,3.1,0.0488,Local structural alteration,0.0732,Local structural alteration,2,1
+5S_rRNA-Acheta-domesticus-1,5S_rRNA,120,unpaired,54,A55C,0.0,0.0,No detected structural change,0.0244,No detected structural change,0,1
+5S_rRNA-Acholeplasma-laidlawii-1,5S_rRNA,112,paired,59,U60G,3.0,0.5682,Extensive structural rearrangement,0.2105,Extensive structural rearrangement,6,2
+5S_rRNA-Acholeplasma-laidlawii-1,5S_rRNA,112,unpaired,54,A55C,1.8,0.0312,No detected structural change,0.3056,Extensive structural rearrangement,11,0
+5S_rRNA-Acholeplasma-laidlawii-2,5S_rRNA,111,paired,58,U59G,3.9,0.6809,Extensive structural rearrangement,0.4375,Extensive structural rearrangement,12,2
+5S_rRNA-Acholeplasma-laidlawii-2,5S_rRNA,111,unpaired,53,A54C,0.5,0.0,No detected structural change,0.3714,Extensive structural rearrangement,8,5
+5S_rRNA-Acholeplasma-laidlawii-3,5S_rRNA,112,paired,59,U60G,0.3,0.7021,Extensive structural rearrangement,0.1351,Extensive structural rearrangement,3,2
+5S_rRNA-Acholeplasma-laidlawii-3,5S_rRNA,112,unpaired,54,A55C,-1.2,0.7021,Extensive structural rearrangement,0.0571,Extensive structural rearrangement,2,0
+5S_rRNA-Achromobacter-cycloclastes-1,5S_rRNA,120,paired,64,C65G,-1.9,0.7742,Extensive structural rearrangement,0.0889,Local structural alteration,3,1
+5S_rRNA-Achromobacter-cycloclastes-1,5S_rRNA,120,unpaired,56,G57C,-0.2,0.6364,Extensive structural rearrangement,0.1087,Local structural alteration,3,2
+5S_rRNA-Achromobacter-denitrificans-1,5S_rRNA,115,paired,63,U64G,-2.8,0.8871,Extensive structural rearrangement,0.1333,Local structural alteration,3,3
+5S_rRNA-Achromobacter-denitrificans-1,5S_rRNA,115,unpaired,51,C52G,-3.1,0.1842,Local structural alteration,0.1702,Local structural alteration,3,5
+5S_rRNA-Achromobacter-xylosoxidans-1,5S_rRNA,114,paired,61,U62G,-0.7,0.72,Extensive structural rearrangement,0.119,Local structural alteration,2,3
+5S_rRNA-Achromobacter-xylosoxidans-1,5S_rRNA,114,unpaired,53,G54C,1.5,0.875,Extensive structural rearrangement,0.0,No detected structural change,0,0
+5S_rRNA-Acidiphilium-acidophilum-1,5S_rRNA,120,paired,67,G68C,0.7,0.5556,Extensive structural rearrangement,0.119,Local structural alteration,4,1
+5S_rRNA-Acidiphilium-acidophilum-1,5S_rRNA,120,unpaired,53,C54G,-1.9,0.3404,Extensive structural rearrangement,0.0732,Local structural alteration,3,0
+5S_rRNA-Acidiphilium-cryptum-1,5S_rRNA,122,paired,67,G68C,0.5,0.3043,Extensive structural rearrangement,0.186,Local structural alteration,6,2
+5S_rRNA-Acidiphilium-cryptum-1,5S_rRNA,122,unpaired,56,G57C,1.8,0.1429,Local structural alteration,0.0244,No detected structural change,1,0
+5S_rRNA-Acidithiobacillus-ferrooxidans-1,5S_rRNA,118,paired,66,G67C,1.3,0.3023,Extensive structural rearrangement,0.1111,Local structural alteration,3,2
+5S_rRNA-Acidithiobacillus-ferrooxidans-1,5S_rRNA,118,unpaired,51,C52G,-1.3,0.0263,No detected structural change,0.1087,Local structural alteration,2,3
+5S_rRNA-Acidithiobacillus-ferrooxidans-2,5S_rRNA,120,paired,67,C68G,-2.3,0.8361,Extensive structural rearrangement,0.0,No detected structural change,0,0
+5S_rRNA-Acidithiobacillus-ferrooxidans-2,5S_rRNA,120,unpaired,52,A53C,-0.5,0.2162,Local structural alteration,0.0,No detected structural change,0,0
+RNaseP-A.ambivalens,RNaseP,262,paired,128,A129C,4.2,0.012,No detected structural change,0.1452,Extensive structural rearrangement,9,0
+RNaseP-A.ambivalens,RNaseP,262,unpaired,141,G142C,-2.8,0.0238,Local structural alteration,0.0317,Local structural alteration,1,1
+RNaseP-A.brierleyi,RNaseP,267,paired,128,G129C,3.9,0.0533,Local structural alteration,0.0862,Extensive structural rearrangement,2,3
+RNaseP-A.brierleyi,RNaseP,267,unpaired,143,A144C,-2.0,0.0658,Local structural alteration,0.0678,Local structural alteration,0,4
+RNaseP-A.chroococcum,RNaseP,294,paired,143,U144G,-1.4,0.3273,Extensive structural rearrangement,0.043,Local structural alteration,3,1
+RNaseP-A.chroococcum,RNaseP,294,unpaired,152,U153G,1.4,0.7947,Extensive structural rearrangement,0.0632,Local structural alteration,3,3
+RNaseP-A.erythreum,RNaseP,310,paired,152,G153C,2.2,0.4887,Extensive structural rearrangement,0.1789,Extensive structural rearrangement,8,9
+RNaseP-A.erythreum,RNaseP,310,unpaired,167,A168C,-3.0,0.0098,No detected structural change,0.303,Extensive structural rearrangement,17,13
+RNaseP-A.eutrophus,RNaseP,341,paired,167,U168G,-2.6,0.6886,Extensive structural rearrangement,0.098,Extensive structural rearrangement,9,1
+RNaseP-A.eutrophus,RNaseP,341,unpaired,184,A185C,-2.0,0.2195,Extensive structural rearrangement,0.2202,Extensive structural rearrangement,16,8
+RNaseP-A.fastidiosum,RNaseP,309,paired,151,C152G,0.0,0.2479,Extensive structural rearrangement,0.0147,No detected structural change,1,0
+RNaseP-A.fastidiosum,RNaseP,309,unpaired,166,A167C,-2.1,0.4853,Extensive structural rearrangement,0.1176,Local structural alteration,8,0
+RNaseP-A.ferrooxidans-g,RNaseP,346,paired,173,G174C,-1.4,0.638,Extensive structural rearrangement,0.0,No detected structural change,0,0
+RNaseP-A.ferrooxidans-g,RNaseP,346,unpaired,182,G183C,1.4,0.0,No detected structural change,0.0439,Extensive structural rearrangement,2,3
+RNaseP-A.ferrooxidans,RNaseP,344,paired,172,C173G,2.4,0.028,Extensive structural rearrangement,0.0,No detected structural change,0,0
+RNaseP-A.ferrooxidans,RNaseP,344,unpaired,180,G181C,1.4,0.0,No detected structural change,0.0094,No detected structural change,1,0
+RNaseP-A.fulgidus,RNaseP,229,paired,103,G104C,0.7,0.16,Local structural alteration,0.0182,No detected structural change,1,0
+RNaseP-A.fulgidus,RNaseP,229,unpaired,119,G120C,1.5,0.1216,Local structural alteration,0.0545,Extensive structural rearrangement,3,0
+RNaseP-A.laidlawii,RNaseP,316,paired,160,A161C,2.8,0.1759,Extensive structural rearrangement,0.1264,Local structural alteration,11,0
+RNaseP-A.laidlawii,RNaseP,316,unpaired,155,A156C,-2.6,0.1389,Local structural alteration,0.0556,Extensive structural rearrangement,2,3
+RNaseP-A.macrocytogenes123,RNaseP,294,paired,143,U144G,0.3,0.5887,Extensive structural rearrangement,0.0455,Local structural alteration,3,1
+RNaseP-A.macrocytogenes123,RNaseP,294,unpaired,152,U153G,-1.5,0.3784,Extensive structural rearrangement,0.0449,Local structural alteration,2,2
+RNaseP-A.nidulans,RNaseP,385,paired,190,A191C,-1.0,0.6344,Extensive structural rearrangement,0.1038,Local structural alteration,6,5
+RNaseP-A.nidulans,RNaseP,385,unpaired,204,G205C,0.0,0.0,No detected structural change,0.0762,Local structural alteration,4,4
+RNaseP-A.obstetricans,RNaseP,404,paired,118,C119G,-1.8,0.3743,Extensive structural rearrangement,0.1205,Extensive structural rearrangement,6,4
+RNaseP-A.obstetricans,RNaseP,404,unpaired,218,A219C,-0.2,0.0,No detected structural change,0.0843,Extensive structural rearrangement,3,4
+RNaseP-A.paspali,RNaseP,294,paired,143,U144G,1.1,0.7153,Extensive structural rearrangement,0.043,Local structural alteration,3,1
+RNaseP-A.paspali,RNaseP,294,unpaired,152,U153G,0.0,0.022,Local structural alteration,0.0632,Extensive structural rearrangement,3,3
+RNaseP-A.pernix,RNaseP,330,paired,158,C159G,4.3,0.0088,No detected structural change,0.0455,Extensive structural rearrangement,3,1
+RNaseP-A.pernix,RNaseP,330,unpaired,180,C181G,1.9,0.8557,Extensive structural rearrangement,0.1919,Extensive structural rearrangement,7,12
+group_I_intron-a.I1.b.Dermocarpa.sp.ATCC29371.C3.tMET,group_I_intron,268,paired,133,G134C,2.7,0.1,Local structural alteration,0.2,Extensive structural rearrangement,10,3
+group_I_intron-a.I1.b.Dermocarpa.sp.ATCC29371.C3.tMET,group_I_intron,268,unpaired,139,A140C,0.0,0.0,No detected structural change,0.0476,Extensive structural rearrangement,2,1
+group_I_intron-a.I1.b.Phormidium.sp.N182.C3.tLEU,group_I_intron,270,paired,129,U130G,-3.3,0.3267,Extensive structural rearrangement,0.1522,Local structural alteration,6,1
+group_I_intron-a.I1.b.Phormidium.sp.N182.C3.tLEU,group_I_intron,270,unpaired,144,U145G,-0.7,0.0909,Local structural alteration,0.2041,Local structural alteration,6,4
+group_I_intron-a.I1.b.S.hofmanii.C3.tMET,group_I_intron,251,paired,125,U126G,4.4,0.0128,No detected structural change,0.0526,Local structural alteration,2,1
+group_I_intron-a.I1.b.S.hofmanii.C3.tMET,group_I_intron,251,unpaired,129,G130C,1.1,0.0,No detected structural change,0.0536,Local structural alteration,3,0
+group_I_intron-a.I1.b.Synechococcus.sp2.C3.tLEU,group_I_intron,265,paired,136,U137G,3.3,0.1778,Extensive structural rearrangement,0.2222,Local structural alteration,10,0
+group_I_intron-a.I1.b.Synechococcus.sp2.C3.tLEU,group_I_intron,265,unpaired,129,U130G,0.0,0.0,No detected structural change,0.087,Extensive structural rearrangement,3,1
+group_I_intron-a.I1.c.A.cherimola.C3.tLEU,group_I_intron,494,paired,149,G150C,3.8,0.0067,No detected structural change,0.0123,No detected structural change,1,0
+group_I_intron-a.I1.c.A.cherimola.C3.tLEU,group_I_intron,494,unpaired,264,A265C,1.1,0.0067,No detected structural change,0.1059,Extensive structural rearrangement,5,4
+group_I_intron-a.I1.c.G.prostrata.C3.tLEU,group_I_intron,336,paired,131,A132C,0.0,0.0,No detected structural change,0.3077,Extensive structural rearrangement,11,5
+group_I_intron-a.I1.c.G.prostrata.C3.tLEU,group_I_intron,336,unpaired,194,U195G,-3.3,0.1386,Local structural alteration,0.3333,Extensive structural rearrangement,9,10
+group_I_intron-a.I1.c.S.bicolor.C3.tLEU,group_I_intron,510,paired,163,G164C,-1.3,0.0265,Local structural alteration,0.0128,No detected structural change,1,0
+group_I_intron-a.I1.c.S.bicolor.C3.tLEU,group_I_intron,510,unpaired,289,C290G,2.4,0.2061,Local structural alteration,0.1412,Local structural alteration,5,7
+group_I_intron-a.I1.e.A.adeninivorans.C1.LSU.2449,group_I_intron,450,paired,253,A254C,-3.7,0.0676,Local structural alteration,0.131,Extensive structural rearrangement,0,11
+group_I_intron-a.I1.e.A.adeninivorans.C1.LSU.2449,group_I_intron,450,unpaired,198,G199C,3.9,0.028,Local structural alteration,0.0658,Extensive structural rearrangement,2,3
+group_I_intron-a.I1.e.A.capsulatus.CBS213.53.C1.SSU.943,group_I_intron,408,paired,217,G218C,2.9,0.3789,Extensive structural rearrangement,0.0484,Extensive structural rearrangement,2,1
+group_I_intron-a.I1.e.A.capsulatus.CBS213.53.C1.SSU.943,group_I_intron,408,unpaired,193,U194G,-0.8,0.1583,Local structural alteration,0.0938,Extensive structural rearrangement,3,3
+group_I_intron-a.I1.e.A.capsulatus.FLs1.C1.SSU,group_I_intron,428,paired,217,U218G,2.4,0.2123,Extensive structural rearrangement,0.0278,Extensive structural rearrangement,2,0
+group_I_intron-a.I1.e.A.capsulatus.FLs1.C1.SSU,group_I_intron,428,unpaired,212,C213G,0.0,0.0,No detected structural change,0.0526,Extensive structural rearrangement,0,4
+group_I_intron-a.I1.e.A.capsulatus.G184B.C1.SSU,group_I_intron,425,paired,209,U210G,-2.4,0.2394,Extensive structural rearrangement,0.1194,Extensive structural rearrangement,2,6
+group_I_intron-a.I1.e.A.capsulatus.G184B.C1.SSU,group_I_intron,425,unpaired,213,A214C,-3.1,0.1825,Extensive structural rearrangement,0.1176,Extensive structural rearrangement,1,7
+group_I_intron-a.I1.e.A.stipitatus.C1.SSU.1046,group_I_intron,408,paired,197,G198C,6.4,0.0076,No detected structural change,0.1494,Extensive structural rearrangement,9,4
+group_I_intron-a.I1.e.A.stipitatus.C1.SSU.1046,group_I_intron,408,unpaired,219,A220C,-2.6,0.1781,Extensive structural rearrangement,0.0952,Local structural alteration,7,1
+group_I_intron-a.I1.e.B.ciliata.JCM6865.C1.SSU.1506,group_I_intron,357,paired,177,C178G,-1.1,0.58,Extensive structural rearrangement,0.0185,No detected structural change,1,0
+group_I_intron-a.I1.e.B.ciliata.JCM6865.C1.SSU.1506,group_I_intron,357,unpaired,182,U183G,-2.0,0.0187,Local structural alteration,0.0536,Local structural alteration,1,2
+group_I_intron-a.I1.e.B.ciliata.JCM6865.C1.SSU.943,group_I_intron,360,paired,168,A169C,4.1,0.0459,Local structural alteration,0.1321,Local structural alteration,3,4
+group_I_intron-a.I1.e.B.ciliata.JCM6865.C1.SSU.943,group_I_intron,360,unpaired,191,A192C,0.2,0.0189,Local structural alteration,0.1897,Extensive structural rearrangement,2,9
+group_I_intron-a.I1.e.B.yamatoana.JCM2896.C1.SSU.1506,group_I_intron,468,paired,232,C233G,-2.9,0.0204,Local structural alteration,0.1299,Extensive structural rearrangement,2,8
+group_I_intron-a.I1.e.B.yamatoana.JCM2896.C1.SSU.1506,group_I_intron,468,unpaired,238,A239C,0.0,0.0,No detected structural change,0.087,Extensive structural rearrangement,6,0
+SRP-Acin.baum._CP000521,SRP,104,paired,53,G54C,4.3,0.0263,No detected structural change,0.0976,Local structural alteration,4,0
+SRP-Acin.baum._CP000521,SRP,104,unpaired,52,A53C,0.8,0.0,No detected structural change,0.119,Extensive structural rearrangement,4,1
+SRP-Acin.spec._CR543861,SRP,47,paired,25,G26C,0.8,0.5,Extensive structural rearrangement,0.6,Extensive structural rearrangement,6,9
+SRP-Acin.spec._CR543861,SRP,47,unpaired,23,A24C,0.0,0.0,No detected structural change,0.1176,Extensive structural rearrangement,1,1
+SRP-Aede.aegy._DW714804,SRP,302,paired,150,C151G,3.1,0.0098,No detected structural change,0.068,Extensive structural rearrangement,6,1
+SRP-Aede.aegy._DW714804,SRP,302,unpaired,163,G164C,0.0,0.0,No detected structural change,0.0762,Extensive structural rearrangement,5,3
+SRP-Aede.aegy._DW714815,SRP,302,paired,144,G145C,4.1,0.0673,Local structural alteration,0.0481,Local structural alteration,5,0
+SRP-Aede.aegy._DW714815,SRP,302,unpaired,169,C170G,0.4,0.0388,Extensive structural rearrangement,0.0935,Extensive structural rearrangement,7,3
+SRP-Aede.aegy._GSP-7159,SRP,301,paired,144,G145C,4.6,0.0097,No detected structural change,0.0463,Extensive structural rearrangement,3,2
+SRP-Aede.aegy._GSP-7159,SRP,301,unpaired,167,G168C,1.4,0.0381,Extensive structural rearrangement,0.0818,Extensive structural rearrangement,5,4
+SRP-Aero.pern._BA000002,SRP,304,paired,143,G144C,4.4,0.0094,No detected structural change,0.0795,Local structural alteration,7,0
+SRP-Aero.pern._BA000002,SRP,304,unpaired,172,A173C,0.0,0.0,No detected structural change,0.0114,No detected structural change,1,0
+SRP-Agro.tume._AE007869,SRP,90,paired,44,U45G,0.0,0.0,No detected structural change,0.3077,Extensive structural rearrangement,3,1
+SRP-Agro.tume._AE007869,SRP,90,unpaired,48,G49C,-2.8,0.2258,Local structural alteration,0.7647,Extensive structural rearrangement,8,5
+SRP-Agro.tume._AE007951,SRP,103,paired,49,G50C,3.5,0.5238,Extensive structural rearrangement,0.027,No detected structural change,1,0
+SRP-Agro.tume._AE007951,SRP,103,unpaired,54,C55G,0.0,0.0,No detected structural change,0.0541,Local structural alteration,2,0
+SRP-Agro.tume._AE008984,SRP,98,paired,48,G49C,4.3,0.0312,No detected structural change,0.0278,No detected structural change,1,0
+SRP-Agro.tume._AE008984,SRP,98,unpaired,52,G53C,-1.6,0.1143,Local structural alteration,0.0789,Local structural alteration,1,2
+SRP-Ajel.caps._CV620298,SRP,158,paired,56,C57G,-0.8,0.7015,Extensive structural rearrangement,0.0435,No detected structural change,0,1
+SRP-Ajel.caps._CV620298,SRP,158,unpaired,99,A100C,0.0,0.0,No detected structural change,0.0909,Local structural alteration,2,0
+SRP-Alka.meta._CP000724,SRP,175,paired,50,A51C,0.0,0.0357,Local structural alteration,0.375,Extensive structural rearrangement,8,4
+SRP-Alka.meta._CP000724,SRP,175,unpaired,93,C94G,1.1,0.0893,Local structural alteration,0.0667,Local structural alteration,0,2
+SRP-Anab.vari._CP000117,SRP,101,paired,49,G50C,2.4,0.3333,Extensive structural rearrangement,0.1316,Local structural alteration,5,0
+SRP-Anab.vari._CP000117,SRP,101,unpaired,53,G54C,-1.8,0.0541,Local structural alteration,0.119,Extensive structural rearrangement,1,4
+SRP-Anae.sp.._CP000769,SRP,88,paired,46,G47C,4.3,0.0333,No detected structural change,0.0556,Local structural alteration,2,0
+SRP-Anae.sp.._CP000769,SRP,88,unpaired,44,A45C,0.0,0.0,No detected structural change,0.0,No detected structural change,0,0
+SRP-Anap.marg._CP000030,SRP,101,paired,49,A50C,0.3,0.3846,Extensive structural rearrangement,0.0488,Local structural alteration,1,1
+SRP-Anap.marg._CP000030,SRP,101,unpaired,53,G54C,-2.0,0.4,Extensive structural rearrangement,0.0714,Local structural alteration,1,2
+SRP-Anop.gamb._CD747410,SRP,295,paired,148,U149G,2.0,0.0098,No detected structural change,0.0,No detected structural change,0,0
+SRP-Anop.gamb._CD747410,SRP,295,unpaired,147,G148C,0.6,0.0,No detected structural change,0.0192,Extensive structural rearrangement,1,1
+tRNA-tdbR00000001-Halobacterium_salinarum-2242-Ala-CGC,tRNA,75,paired,38,G39C,3.6,0.16,Local structural alteration,0.0,No detected structural change,0,0
+tRNA-tdbR00000001-Halobacterium_salinarum-2242-Ala-CGC,tRNA,75,unpaired,36,A37C,0.0,0.0,No detected structural change,0.0,No detected structural change,0,0
+tRNA-tdbR00000002-Haloferax_volcanii-2246-Ala-CGC,tRNA,75,paired,38,G39C,3.6,0.16,Local structural alteration,0.0,No detected structural change,0,0
+tRNA-tdbR00000002-Haloferax_volcanii-2246-Ala-CGC,tRNA,75,unpaired,36,A37C,0.0,0.0,No detected structural change,0.0,No detected structural change,0,0
+tRNA-tdbR00000003-Haloferax_volcanii-2246-Ala-GGC,tRNA,75,paired,38,G39C,1.6,0.9286,Extensive structural rearrangement,0.4074,Extensive structural rearrangement,6,5
+tRNA-tdbR00000003-Haloferax_volcanii-2246-Ala-GGC,tRNA,75,unpaired,36,U37G,-0.7,0.6857,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000004-Haloferax_volcanii-2246-Ala-UGC,tRNA,75,paired,38,G39C,4.1,0.4483,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000004-Haloferax_volcanii-2246-Ala-UGC,tRNA,75,unpaired,36,A37C,1.7,0.087,Local structural alteration,0.0,No detected structural change,0,0
+tRNA-tdbR00000005-Mycoplasma_capricolum-2095-Ala-UGC,tRNA,76,paired,39,C40G,1.4,0.2903,Extensive structural rearrangement,0.3333,Extensive structural rearrangement,6,2
+tRNA-tdbR00000005-Mycoplasma_capricolum-2095-Ala-UGC,tRNA,76,unpaired,37,C38G,-4.0,0.5946,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000007-Bacillus_subtilis-1423-Ala-5GC,tRNA,76,paired,39,C40G,0.3,0.8333,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000007-Bacillus_subtilis-1423-Ala-5GC,tRNA,76,unpaired,37,C38G,-2.8,0.75,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000008-Escherichia_coli-562-Ala-GGC,tRNA,76,paired,39,C40G,1.9,0.8409,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000008-Escherichia_coli-562-Ala-GGC,tRNA,76,unpaired,37,U38G,-0.3,0.8333,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000009-Escherichia_coli-562-Ala-VGC,tRNA,76,paired,39,C40G,0.7,0.7222,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000009-Escherichia_coli-562-Ala-VGC,tRNA,76,unpaired,37,C38G,-1.6,0.7059,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000010-Escherichia_coli-562-Ala-VGC,tRNA,76,paired,39,C40G,1.7,0.8095,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000010-Escherichia_coli-562-Ala-VGC,tRNA,76,unpaired,37,C38G,-1.4,0.0714,Local structural alteration,0.0,No detected structural change,0,0
+tRNA-tdbR00000011-Neurospora_crassa-5141-Ala-UGC,tRNA,75,paired,39,U40G,-1.0,0.5625,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000011-Neurospora_crassa-5141-Ala-UGC,tRNA,75,unpaired,36,U37G,0.0,0.6364,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000012-Saccharomyces_cerevisiae-4932-Ala-IGC,tRNA,76,paired,39,G40C,3.9,0.4231,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000012-Saccharomyces_cerevisiae-4932-Ala-IGC,tRNA,76,unpaired,37,U38G,-0.3,0.4828,Extensive structural rearrangement,0.0435,No detected structural change,0,1
+tRNA-tdbR00000013-Pichia_jadinii-4903-Ala-IGC,tRNA,76,paired,39,C40G,2.2,0.8889,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000013-Pichia_jadinii-4903-Ala-IGC,tRNA,76,unpaired,37,U38G,-0.7,0.0909,Local structural alteration,0.0,No detected structural change,0,0
+tRNA-tdbR00000014-Bombyx_mori-7091-Ala-IGC,tRNA,76,paired,39,U40G,-0.3,0.878,Extensive structural rearrangement,0.0435,No detected structural change,0,1
+tRNA-tdbR00000014-Bombyx_mori-7091-Ala-IGC,tRNA,76,unpaired,37,U38G,-3.0,0.881,Extensive structural rearrangement,0.0435,No detected structural change,0,1
+tRNA-tdbR00000015-Bombyx_mori-7091-Ala-IGC,tRNA,76,paired,39,C40G,0.5,0.7353,Extensive structural rearrangement,0.0435,No detected structural change,0,1
+tRNA-tdbR00000015-Bombyx_mori-7091-Ala-IGC,tRNA,76,unpaired,37,U38G,-0.7,0.087,Local structural alteration,0.0,No detected structural change,0,0
+tRNA-tdbR00000016-Homo_sapiens-9606-Ala-IGC,tRNA,76,paired,39,C40G,3.0,0.7273,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tRNA-tdbR00000016-Homo_sapiens-9606-Ala-IGC,tRNA,76,unpaired,37,U38G,-0.7,0.087,Local structural alteration,0.0,No detected structural change,0,0
+telomerase-AC121792.109554-109950,telomerase,397,paired,218,C219G,-1.7,0.04,Local structural alteration,0.2174,Local structural alteration,6,4
+telomerase-AC121792.109554-109950,telomerase,397,unpaired,167,A168C,4.5,0.0081,No detected structural change,0.4167,Extensive structural rearrangement,14,6
+telomerase-AF147806.247-692,telomerase,446,paired,254,C255G,0.0,0.0133,Local structural alteration,0.0108,No detected structural change,0,1
+telomerase-AF147806.247-692,telomerase,446,unpaired,188,G189C,-2.5,0.1195,Extensive structural rearrangement,0.0538,Extensive structural rearrangement,4,1
+telomerase-AF221906.96-545,telomerase,450,paired,235,C236G,0.2,0.625,Extensive structural rearrangement,0.3019,Extensive structural rearrangement,12,20
+telomerase-AF221906.96-545,telomerase,450,unpaired,201,A202C,0.6,0.0,No detected structural change,0.0562,Local structural alteration,2,3
+telomerase-AF221908.136-584,telomerase,449,paired,236,C237G,-0.1,0.9897,Extensive structural rearrangement,0.0674,Extensive structural rearrangement,4,2
+telomerase-AF221908.136-584,telomerase,449,unpaired,209,G210C,-0.3,0.0411,Local structural alteration,0.0337,Extensive structural rearrangement,1,2
+telomerase-AF221909.98-496,telomerase,399,paired,206,C207G,-1.2,0.1849,Extensive structural rearrangement,0.1404,Extensive structural rearrangement,3,5
+telomerase-AF221909.98-496,telomerase,399,unpaired,182,C183G,3.3,0.0152,Local structural alteration,0.2037,Extensive structural rearrangement,9,2
+telomerase-AF221910.112-554,telomerase,443,paired,222,G223C,-1.1,0.2284,Extensive structural rearrangement,0.1935,Local structural alteration,12,6
+telomerase-AF221910.112-554,telomerase,443,unpaired,220,C221G,-4.7,0.2635,Extensive structural rearrangement,0.1461,Local structural alteration,11,2
+telomerase-AF221911.104-513,telomerase,410,paired,212,G213C,-2.4,0.0152,Local structural alteration,0.2093,Extensive structural rearrangement,2,16
+telomerase-AF221911.104-513,telomerase,410,unpaired,194,C195G,-0.3,0.1849,Extensive structural rearrangement,0.0822,Local structural alteration,3,3
+telomerase-AF221912.98-564,telomerase,467,paired,250,C251G,1.7,0.4416,Extensive structural rearrangement,0.0891,Extensive structural rearrangement,6,3
+telomerase-AF221912.98-564,telomerase,467,unpaired,209,C210G,-5.8,0.0065,No detected structural change,0.339,Extensive structural rearrangement,20,20
+telomerase-AF221913.109-520,telomerase,412,paired,202,C203G,-2.6,0.0662,Local structural alteration,0.25,Extensive structural rearrangement,8,13
+telomerase-AF221913.109-520,telomerase,412,unpaired,214,U215G,0.0,0.0,No detected structural change,0.2073,Extensive structural rearrangement,6,11
+telomerase-AF221914.112-589,telomerase,478,paired,269,G270C,3.6,0.0062,No detected structural change,0.381,Extensive structural rearrangement,18,22
+telomerase-AF221914.112-589,telomerase,478,unpaired,211,C212G,-6.0,0.0062,No detected structural change,0.2,Extensive structural rearrangement,7,12
+telomerase-AF221916.94-481,telomerase,388,paired,209,C210G,2.6,0.2697,Extensive structural rearrangement,0.0476,Extensive structural rearrangement,2,1
+telomerase-AF221916.94-481,telomerase,388,unpaired,170,C171G,0.8,0.7523,Extensive structural rearrangement,0.1692,Local structural alteration,8,3
+telomerase-AF221917.99-542,telomerase,444,paired,229,U230G,0.0,0.0,No detected structural change,0.2842,Extensive structural rearrangement,19,8
+telomerase-AF221917.99-542,telomerase,444,unpaired,209,U210G,1.4,0.0068,No detected structural change,0.1684,Extensive structural rearrangement,8,8
+telomerase-AF221918.97-547,telomerase,451,paired,233,G234C,6.1,0.0134,Local structural alteration,0.101,Extensive structural rearrangement,4,6
+telomerase-AF221918.97-547,telomerase,451,unpaired,209,G210C,-3.4,0.0067,No detected structural change,0.3143,Extensive structural rearrangement,21,12
+telomerase-AF221919.107-614,telomerase,508,paired,297,G298C,7.2,0.0054,No detected structural change,0.2381,Extensive structural rearrangement,13,12
+telomerase-AF221919.107-614,telomerase,508,unpaired,236,G237C,2.2,0.4009,Extensive structural rearrangement,0.1327,Local structural alteration,8,5
+telomerase-AF221920.99-541,telomerase,443,paired,234,G235C,-4.0,0.0403,Local structural alteration,0.1512,Local structural alteration,3,10
+telomerase-AF221920.99-541,telomerase,443,unpaired,194,G195C,4.7,0.8058,Extensive structural rearrangement,0.1125,Extensive structural rearrangement,5,4
+tmRNA-Acid.caps._TRW-240015_1-352,tmRNA,352,paired,188,U189G,-1.3,0.8316,Extensive structural rearrangement,0.1977,Extensive structural rearrangement,11,6
+tmRNA-Acid.caps._TRW-240015_1-352,tmRNA,352,unpaired,158,A159C,-0.8,0.1416,Local structural alteration,0.1294,Local structural alteration,6,5
+tmRNA-Acid.ferr._TRW-133824_1-364,tmRNA,364,paired,179,G180C,2.0,0.5926,Extensive structural rearrangement,0.0946,Extensive structural rearrangement,3,4
+tmRNA-Acid.ferr._TRW-133824_1-364,tmRNA,364,unpaired,184,U185G,-0.4,0.4867,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tmRNA-Acid.ferr._TRW-243159_1-364,tmRNA,364,paired,179,G180C,1.5,0.5976,Extensive structural rearrangement,0.0933,Extensive structural rearrangement,3,4
+tmRNA-Acid.ferr._TRW-243159_1-364,tmRNA,364,unpaired,184,U185G,-0.3,0.52,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tmRNA-Acid.ferr._TRW-920_1-341,tmRNA,341,paired,189,A190C,-0.5,0.5177,Extensive structural rearrangement,0.1294,Extensive structural rearrangement,5,6
+tmRNA-Acid.ferr._TRW-920_1-341,tmRNA,341,unpaired,124,U125G,-0.4,0.0097,No detected structural change,0.0976,Local structural alteration,5,3
+tmRNA-Acin.spec._CR543861_1-360,tmRNA,360,paired,161,U162G,-3.3,0.3145,Extensive structural rearrangement,0.2581,Extensive structural rearrangement,18,6
+tmRNA-Acin.spec._CR543861_1-360,tmRNA,360,unpaired,191,A192C,0.0,0.0,No detected structural change,0.1,Extensive structural rearrangement,6,3
+tmRNA-Acti.acti._TRW-272556_1-366,tmRNA,366,paired,195,G196C,2.6,0.0093,No detected structural change,0.2133,Extensive structural rearrangement,7,9
+tmRNA-Acti.acti._TRW-272556_1-366,tmRNA,366,unpaired,174,A175C,-2.1,0.5034,Extensive structural rearrangement,0.1951,Extensive structural rearrangement,0,16
+tmRNA-Acti.naes._TRW-240017_1-371,tmRNA,371,paired,197,G198C,0.8,0.194,Extensive structural rearrangement,0.2192,Extensive structural rearrangement,7,9
+tmRNA-Acti.naes._TRW-240017_1-371,tmRNA,371,unpaired,163,C164G,-1.4,0.0164,Local structural alteration,0.1231,Local structural alteration,7,1
+tmRNA-Acti.pleu._TRW-228399_1-366,tmRNA,366,paired,194,G195C,-0.4,0.2458,Extensive structural rearrangement,0.0759,Extensive structural rearrangement,3,3
+tmRNA-Acti.pleu._TRW-228399_1-366,tmRNA,366,unpaired,174,A175C,-0.2,0.4318,Extensive structural rearrangement,0.0395,Local structural alteration,3,0
+tmRNA-Acti.pleu._TRW-44294_1-366,tmRNA,366,paired,193,C194G,0.3,0.6216,Extensive structural rearrangement,0.0,No detected structural change,0,0
+tmRNA-Acti.pleu._TRW-44294_1-366,tmRNA,366,unpaired,175,A176C,0.0,0.0,No detected structural change,0.0641,Local structural alteration,0,5
+tmRNA-Acti.succ._TRW-339671_1-367,tmRNA,367,paired,197,G198C,-0.9,0.6467,Extensive structural rearrangement,0.0641,Local structural alteration,5,0
+tmRNA-Acti.succ._TRW-339671_1-367,tmRNA,367,unpaired,172,A173C,-0.4,0.1496,Local structural alteration,0.3011,Extensive structural rearrangement,13,15
+tmRNA-Aero.hydr._AY442269_1-360,tmRNA,360,paired,199,G200C,2.8,0.6747,Extensive structural rearrangement,0.0667,Extensive structural rearrangement,5,2
+tmRNA-Aero.hydr._AY442269_1-360,tmRNA,360,unpaired,166,A167C,0.0,0.0,No detected structural change,0.1262,Local structural alteration,13,0
+tmRNA-Aero.hydr._CP000462_1-360,tmRNA,360,paired,198,U199G,-5.3,0.0374,Local structural alteration,0.156,Extensive structural rearrangement,14,3
+tmRNA-Aero.hydr._CP000462_1-360,tmRNA,360,unpaired,165,U166G,-1.9,0.1416,Local structural alteration,0.2162,Extensive structural rearrangement,19,5
+tmRNA-Alka.meta._TRW-293826_1-355,tmRNA,355,paired,194,U195G,-2.9,0.2061,Local structural alteration,0.2466,Extensive structural rearrangement,13,5
+tmRNA-Alka.meta._TRW-293826_1-355,tmRNA,355,unpaired,129,G130C,2.2,0.184,Extensive structural rearrangement,0.058,Local structural alteration,3,1
+tmRNA-Anab.vari._CP000117_1-390,tmRNA,390,paired,223,C224G,2.1,0.7031,Extensive structural rearrangement,0.1522,Extensive structural rearrangement,6,8
+tmRNA-Anab.vari._CP000117_1-390,tmRNA,390,unpaired,161,C162G,-3.7,0.5771,Extensive structural rearrangement,0.1685,Extensive structural rearrangement,10,5
+tmRNA-Aqui.aeol._AE000749_1-344,tmRNA,344,paired,182,U183G,1.0,0.3857,Extensive structural rearrangement,0.0645,Local structural alteration,6,0
+tmRNA-Aqui.aeol._AE000749_1-344,tmRNA,344,unpaired,162,U163G,-0.2,0.018,Extensive structural rearrangement,0.0745,Extensive structural rearrangement,6,1

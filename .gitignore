@@ -1,0 +1,12 @@
+*.pt
+*.pth
+*.safetensors
+*.bin
+data/raw/
+data/processed/
+logs/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.cache/

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>RNA-SHIFT Report — plant_miRNA_precursor_like</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --ink: #1a1a1a;
+    --muted: #555555;
+    --rule: #d0d0d0;
+    --rule-strong: #1a1a1a;
+    --blue: #0072B2;
+    --vermilion: #D55E00;
+    --gold: #B8860B;
+    --slate: #666666;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: var(--bg);
+    color: var(--ink);
+    margin: 0;
+    padding: 36px 24px 64px;
+    line-height: 1.55;
+  }
+  .page { max-width: 980px; margin: 0 auto; }
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: Arial, Helvetica, sans-serif; font-size: 0.78rem;
+    color: var(--muted); border-bottom: 1px solid var(--rule); padding-bottom: 8px; margin-bottom: 20px;
+  }
+  .topbar a { color: var(--ink); text-decoration: none; }
+  .topbar a:hover { text-decoration: underline; }
+  .print-btn {
+    font-family: Arial, Helvetica, sans-serif; font-size: 0.75rem;
+    background: #fff; color: #1a1a1a; border: 1px solid #999; padding: 4px 10px;
+    cursor: pointer; border-radius: 2px;
+  }
+  .print-btn:hover { background: #f5f5f5; }
+  h1 {
+    font-size: 1.65rem; font-weight: normal; margin: 0 0 6px; letter-spacing: -0.01em;
+    word-break: break-word;
+  }
+  .meta-line {
+    font-family: Arial, Helvetica, sans-serif; font-size: 0.84rem; color: var(--muted);
+    margin: 0 0 22px; padding-bottom: 14px; border-bottom: 2px solid var(--rule-strong);
+  }
+  h2 {
+    font-family: Arial, Helvetica, sans-serif; font-size: 0.92rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink);
+    margin: 28px 0 10px;
+  }
+  table {
+    width: 100%; border-collapse: collapse; margin: 6px 0 6px;
+    font-family: Arial, Helvetica, sans-serif; font-size: 0.84rem;
+    border-top: 2px solid var(--rule-strong); border-bottom: 1.5px solid var(--rule-strong);
+  }
+  th, td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #e6e6e6; }
+  th { font-weight: 700; border-bottom: 1px solid var(--rule-strong); font-size: 0.78rem; color: var(--ink); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .table-note { font-size: 0.78rem; color: var(--muted); margin: 4px 0 0; font-style: italic; }
+
+  .fig-controls {
+    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+    margin: 14px 0 10px; font-family: Arial, Helvetica, sans-serif;
+  }
+  .tabs { display: flex; gap: 0; border: 1px solid #999; border-radius: 2px; overflow: hidden; }
+  .tab {
+    background: #ffffff; color: #333; border: none; border-right: 1px solid #ccc;
+    padding: 6px 12px; font-size: 0.78rem; cursor: pointer; font-family: Arial, Helvetica, sans-serif;
+  }
+  .tab:last-child { border-right: none; }
+  .tab:hover { background: #f2f2f2; }
+  .tab.active { background: #1a1a1a; color: #ffffff; font-weight: 600; }
+
+  .fig-grid {
+    display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 18px;
+    border-top: 1px solid var(--rule); padding-top: 14px;
+  }
+  @media (max-width: 820px) { .fig-grid { grid-template-columns: 1fr; } }
+  .panel { border: 1px solid #e0e0e0; background: #fff; padding: 10px; }
+  .panel-label {
+    font-family: Arial, Helvetica, sans-serif; font-size: 0.78rem; font-weight: 700;
+    color: var(--ink); display: flex; justify-content: space-between; margin-bottom: 6px;
+  }
+  .panel-label span.sub { font-weight: 400; color: var(--muted); }
+  svg#structSvg, svg#arcSvg { width: 100%; height: 340px; display: block; }
+  svg#arcSvg { height: 210px; }
+  canvas#rna3d { width: 100%; height: 340px; display: block; cursor: grab; }
+  canvas#rna3d:active { cursor: grabbing; }
+  .legend {
+    display: flex; gap: 16px; flex-wrap: wrap;
+    font-family: Arial, Helvetica, sans-serif; font-size: 0.76rem; color: var(--muted);
+    margin: 10px 0 4px;
+  }
+  .swatch { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 5px; }
+  .dot-swatch { display: inline-block; width: 8px; height: 8px; border-radius: 50%; vertical-align: middle; margin-right: 5px; }
+  .caption { font-size: 0.82rem; color: #333; margin: 6px 0 0; line-height: 1.45; }
+
+  .seq-label {
+    font-family: Arial, Helvetica, sans-serif; font-size: 0.74rem; font-weight: 700;
+    color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; margin: 12px 0 3px;
+  }
+  pre {
+    font-family: "Courier New", Courier, monospace; font-size: 0.8rem;
+    background: #fafafa; border: 1px solid #e0e0e0; padding: 8px 10px;
+    margin: 0; white-space: pre-wrap; word-break: break-all; color: #1a1a1a;
+  }
+  footer {
+    margin-top: 36px; padding-top: 10px; border-top: 1px solid var(--rule);
+    font-family: Arial, Helvetica, sans-serif; font-size: 0.74rem; color: var(--muted);
+    display: flex; justify-content: space-between;
+  }
+  @media print {
+    body { padding: 0; }
+    .topbar .print-btn, .tabs { display: none; }
+    .panel { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="topbar">
+    <div><a href="index.html">&larr; All Reports</a> &nbsp;/&nbsp; RNA-SHIFT Structural Analysis Report</div>
+    <button class="print-btn" onclick="window.print()">Print / Save PDF</button>
+  </div>
+
+  <h1>plant_miRNA_precursor_like</h1>
+  <p class="meta-line">
+    <strong>Classification:</strong> Unknown &nbsp;&middot;&nbsp;
+    <strong>Family:</strong> Plant (Oryza pre-miRNA motif) &nbsp;&middot;&nbsp;
+    <strong>Length:</strong> 58 nt &nbsp;&middot;&nbsp;
+    <strong>WT MFE (RNAfold 2.8.0):</strong> -39.10 kcal/mol
+  </p>
+
+  <h2>1. Structural Summary</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Prediction Method</th>
+        <th class="num">Base Pairs</th>
+        <th class="num">Length (nt)</th>
+        <th class="num">WT MFE (kcal/mol)</th>
+        <th class="num">Note</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr>
+        <td>RNAFM_Hybrid (proposed)</td>
+        <td class="num">21</td>
+        <td class="num">58</td>
+        <td class="num">—</td>
+        <td class="num">No reference structure</td>
+      </tr>
+      <tr>
+        <td>RNAfold 2.8.0 (baseline)</td>
+        <td class="num">26</td>
+        <td class="num">58</td>
+        <td class="num">-39.10</td>
+        <td class="num">Thermodynamic MFE</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="table-note">Table 1. Summary of predicted secondary structure metrics for plant_miRNA_precursor_like. Base pairs were extracted with a greedy non-crossing decoder (threshold 0.5).</p>
+
+  <h2>2. Secondary Structure Visualization</h2>
+  <div class="fig-controls">
+    <div class="tabs" id="viewTabs">
+      <button class="tab active" data-view="hybrid">WT: RNAFM_Hybrid</button>
+      <button class="tab" data-view="rnafold">WT: RNAfold 2.8.0</button>
+      
+      <button class="tab" data-view="mut">Mutant (G19C)</button>
+    </div>
+    <div style="font-size:0.76rem; color:#555;" id="pairBadge"></div>
+  </div>
+
+  <div class="fig-grid">
+    <div class="panel">
+      <div class="panel-label"><span>A. Circular Base-Pairing Diagram</span><span class="sub">2D SVG</span></div>
+      <svg id="structSvg" viewBox="0 0 520 390"></svg>
+    </div>
+    <div class="panel">
+      <div class="panel-label"><span>B. Topological 3D Projection</span><span class="sub">Drag to rotate</span></div>
+      <canvas id="rna3d" width="440" height="340"></canvas>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top: 14px;">
+    <div class="panel-label"><span>C. Linear Arc Diagram (5' &rarr; 3')</span><span class="sub">Stem &amp; long-range contacts</span></div>
+    <svg id="arcSvg" viewBox="0 0 940 200"></svg>
+  </div>
+
+  <div class="legend">
+    <span><i class="swatch" style="background:#0072B2"></i>G&ndash;C pair</span>
+    <span><i class="swatch" style="background:#666666"></i>A&ndash;U / G&ndash;U pair</span>
+    <span><i class="swatch" style="border-top:2px dashed #D55E00"></i>Disrupted pair (vs. WT)</span>
+    <span><i class="dot-swatch" style="background:#B8860B"></i>Substituted nucleotide</span>
+  </div>
+  <p class="caption"><strong>Figure 1.</strong> Predicted secondary structure topology for <em>plant_miRNA_precursor_like</em>. <strong>(A)</strong> Circular chord representation of predicted canonical base pairs. <strong>(B)</strong> Interactive 3D topological projection derived from predicted base-pair connectivity (not atomic PDB coordinates). <strong>(C)</strong> Linear arc diagram highlighting nested stems and long-range interactions from 5' to 3'.</p>
+
+  
+        <h2>3. In Silico Single-Point Mutation Analysis (G19C)</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th class="num">Position</th>
+              <th class="num">&Delta;&Delta;G (kcal/mol)</th>
+              <th class="num">Jaccard Distance</th>
+              <th class="num">Retained</th>
+              <th class="num">Disrupted</th>
+              <th class="num">New Pairs</th>
+              <th>Classification</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>RNAFM_Hybrid</td>
+              <td class="num">19</td>
+              <td class="num">+5.300</td>
+              <td class="num">0.4231</td>
+              <td class="num">15</td>
+              <td class="num">6</td>
+              <td class="num">5</td>
+              <td>Extensive structural rearrangement</td>
+            </tr>
+            <tr>
+              <td>RNAfold 2.8.0</td>
+              <td class="num">19</td>
+              <td class="num">+5.300</td>
+              <td class="num">0.0769</td>
+              <td class="num">24</td>
+              <td class="num">2</td>
+              <td class="num">0</td>
+              <td>Local structural alteration</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="table-note">Table 2. Comparative structural perturbation metrics for substitution G19C (pos 19). Free-energy change (&Delta;&Delta;G) is computed via ViennaRNA 2.8.0 (MFE<sub>mutant</sub> &minus; MFE<sub>wild-type</sub>).</p>
+        <div class="interp-box"><strong>Structural Interpretation:</strong> The single-point substitution <strong>G19C</strong> occurs at nucleotide position 19 (a paired stem position in RNAFM_Hybrid; a paired stem position in RNAfold) and destabilizes the thermodynamic fold (&Delta;&Delta;G = +5.300 kcal/mol). The two models diverge: <strong>RNAFM_Hybrid</strong> predicts <em>extensive structural rearrangement</em> (6 disrupted, 5 new pairs; JD = 0.4231), whereas <strong>RNAfold 2.8.0</strong> predicts <em>local structural alteration</em> (2 disrupted, 0 new pairs; JD = 0.0769). This reflects higher sensitivity of pretrained evolutionary embeddings (RNAFM_Hybrid) to this substitution.</div>
+        
+
+  <h2>4. Sequence and Dot-Bracket Notation</h2>
+  <div class="seq-label">Wild-Type Sequence (5' &rarr; 3')</div>
+  <pre>GGGCUGAGCUUGGUGAAUGUGUCUUGUCCGUAGGUACACAUUUCACCAAGCUCAGCCU</pre>
+  <div class="seq-label">RNAFM_Hybrid Predicted Structure</div>
+  <pre>.(((((((((((((((((((((.............)))))).))))))))))))))).</pre>
+  <div class="seq-label">RNAfold 2.8.0 Predicted Structure</div>
+  <pre>((((((((((((((((((((((((((....)))).))))).)))))))))))))))))</pre>
+  
+  <div class='seq-label'>Mutant Sequence (G19C)</div><pre>GGGCUGAGCUUGGUGAAUCUGUCUUGUCCGUAGGUACACAUUUCACCAAGCUCAGCCU</pre><div class='seq-label'>Mutant Predicted Structure (RNAFM_Hybrid)</div><pre>.((((((((((((((((..((((.............)))).)))))))))))))))).</pre>
+
+  <footer>
+    <span>RNA-SHIFT Pipeline &middot; Pretrained RNA-FM + 2D Dilated ResNet</span>
+    <span>Sample: plant_miRNA_precursor_like</span>
+  </footer>
+</div>
+
+<script>
+const REC = {"id": "plant_miRNA_precursor_like", "category": "Unknown", "family": "Plant (Oryza pre-miRNA motif)", "length": 58, "sequence": "GGGCUGAGCUUGGUGAAUGUGUCUUGUCCGUAGGUACACAUUUCACCAAGCUCAGCCU", "ref_ss": null, "hybrid_ss": ".(((((((((((((((((((((.............)))))).))))))))))))))).", "hybrid_pair_count": 21, "rnafold_ss": "((((((((((((((((((((((((((....)))).))))).)))))))))))))))))", "rnafold_pair_count": 26, "wt_mfe": -39.099998474121094, "report_file": "plant_miRNA_precursor_like.html", "mutation": {"name": "G19C", "pos": 18, "mut_seq": "GGGCUGAGCUUGGUGAAUCUGUCUUGUCCGUAGGUACACAUUUCACCAAGCUCAGCCU", "mut_hybrid_ss": ".((((((((((((((((..((((.............)))).)))))))))))))))).", "ddg": 5.299999237060547, "hybrid_shift": {"retained": 15, "disrupted": 6, "new_formed": 5, "jaccard_dist": 0.4231, "label": "Extensive structural rearrangement", "retained_pairs": [[1, 56], [2, 55], [3, 54], [4, 53], [5, 52], [6, 51], [7, 50], [8, 49], [9, 48], [10, 47], [11, 46], [12, 45], [13, 44], [14, 43], [15, 42]], "disrupted_pairs": [[16, 40], [17, 39], [18, 38], [19, 37], [20, 36], [21, 35]], "new_pairs": [[16, 41], [19, 39], [20, 38], [21, 37], [22, 36]]}, "rnafold_shift": {"retained": 24, "disrupted": 2, "new_formed": 0, "jaccard_dist": 0.0769, "label": "Local structural alteration", "retained_pairs": [[0, 57], [1, 56], [2, 55], [3, 54], [4, 53], [5, 52], [6, 51], [7, 50], [8, 49], [9, 48], [10, 47], [11, 46], [12, 45], [13, 44], [14, 43], [15, 42], [16, 41], [19, 37], [20, 36], [21, 35], [22, 33], [23, 32], [24, 31], [25, 30]], "disrupted_pairs": [[17, 39], [18, 38]], "new_pairs": []}}};
+const NT_FILL = { A: "#4d4d4d", U: "#7f7f7f", G: "#0072B2", C: "#262626" };
+
+function parsePairs(ss) {
+  const st = [], out = [];
+  for (let i = 0; i < ss.length; i++) {
+    if (ss[i] === '(') st.push(i);
+    else if (ss[i] === ')' && st.length) out.push([st.pop(), i]);
+  }
+  return out;
+}
+
+function getViewData(view) {
+  if (view === 'rnafold') return { seq: REC.sequence, ss: REC.rnafold_ss, pairs: parsePairs(REC.rnafold_ss), mutPos: -1, disrupted: [] };
+  if (view === 'ref' && REC.ref_ss) return { seq: REC.sequence, ss: REC.ref_ss, pairs: parsePairs(REC.ref_ss), mutPos: -1, disrupted: [] };
+  if (view === 'mut' && REC.mutation) return {
+    seq: REC.mutation.mut_seq,
+    ss: REC.mutation.mut_hybrid_ss,
+    pairs: parsePairs(REC.mutation.mut_hybrid_ss),
+    mutPos: REC.mutation.pos,
+    disrupted: REC.mutation.hybrid_shift.disrupted_pairs || []
+  };
+  return { seq: REC.sequence, ss: REC.hybrid_ss, pairs: parsePairs(REC.hybrid_ss), mutPos: REC.mutation ? REC.mutation.pos : -1, disrupted: [] };
+}
+
+function draw2D(data) {
+  const svg = document.getElementById('structSvg');
+  svg.innerHTML = '';
+  const ns = 'http://www.w3.org/2000/svg';
+  const L = data.seq.length;
+  const cx = 260, cy = 195, R = Math.min(152, Math.max(108, 128 + L * 0.08));
+  const pts = [];
+  for (let i = 0; i < L; i++) {
+    const ang = -Math.PI / 2 + (2 * Math.PI * i) / L;
+    pts.push([cx + R * Math.cos(ang), cy + R * Math.sin(ang)]);
+  }
+
+  const ring = document.createElementNS(ns, 'polyline');
+  ring.setAttribute('points', pts.map(p => p.join(',')).join(' '));
+  ring.setAttribute('fill', 'none');
+  ring.setAttribute('stroke', '#cccccc');
+  ring.setAttribute('stroke-width', '1.1');
+  svg.appendChild(ring);
+
+  data.disrupted.forEach(([i, j]) => {
+    if (i >= L || j >= L) return;
+    const p1 = pts[i], p2 = pts[j];
+    const path = document.createElementNS(ns, 'path');
+    path.setAttribute('d', `M ${p1[0]} ${p1[1]} Q ${cx} ${cy} ${p2[0]} ${p2[1]}`);
+    path.setAttribute('fill', 'none');
+    path.setAttribute('stroke', '#D55E00');
+    path.setAttribute('stroke-width', '1.6');
+    path.setAttribute('stroke-dasharray', '4 3');
+    svg.appendChild(path);
+  });
+
+  data.pairs.forEach(([i, j]) => {
+    const p1 = pts[i], p2 = pts[j];
+    const isGC = (data.seq[i] === 'G' && data.seq[j] === 'C') || (data.seq[i] === 'C' && data.seq[j] === 'G');
+    const path = document.createElementNS(ns, 'path');
+    path.setAttribute('d', `M ${p1[0]} ${p1[1]} Q ${cx} ${cy} ${p2[0]} ${p2[1]}`);
+    path.setAttribute('fill', 'none');
+    path.setAttribute('stroke', isGC ? '#0072B2' : '#7a7a7a');
+    path.setAttribute('stroke-opacity', isGC ? '0.82' : '0.55');
+    path.setAttribute('stroke-width', isGC ? '1.6' : '1.1');
+    svg.appendChild(path);
+  });
+
+  const showLabels = L <= 90;
+  const nodeR = L > 140 ? 2.0 : (L > 80 ? 3.0 : 5.2);
+  for (let i = 0; i < L; i++) {
+    const [x, y] = pts[i];
+    const isMut = i === data.mutPos;
+    const c = document.createElementNS(ns, 'circle');
+    c.setAttribute('cx', x); c.setAttribute('cy', y);
+    c.setAttribute('r', isMut ? nodeR + 2.8 : nodeR);
+    c.setAttribute('fill', isMut ? '#B8860B' : (NT_FILL[data.seq[i]] || '#333'));
+    c.setAttribute('stroke', '#ffffff');
+    c.setAttribute('stroke-width', isMut ? '1.4' : '0.6');
+    const title = document.createElementNS(ns, 'title');
+    title.textContent = `${data.seq[i]}${i + 1} (${data.ss[i]})`;
+    c.appendChild(title);
+    svg.appendChild(c);
+
+    if (showLabels) {
+      const ang = -Math.PI / 2 + (2 * Math.PI * i) / L;
+      const lx = cx + (R + 13) * Math.cos(ang);
+      const ly = cy + (R + 13) * Math.sin(ang);
+      const t = document.createElementNS(ns, 'text');
+      t.setAttribute('x', lx); t.setAttribute('y', ly + 3);
+      t.setAttribute('text-anchor', 'middle');
+      t.setAttribute('font-family', 'Arial, Helvetica, sans-serif');
+      t.setAttribute('font-size', L > 60 ? '7.2' : '9');
+      t.setAttribute('fill', isMut ? '#B8860B' : '#333333');
+      t.setAttribute('font-weight', isMut ? 'bold' : 'normal');
+      t.textContent = data.seq[i];
+      svg.appendChild(t);
+    }
+  }
+  document.getElementById('pairBadge').textContent = `${data.pairs.length} predicted pairs`;
+}
+
+function drawArc(data) {
+  const svg = document.getElementById('arcSvg');
+  svg.innerHTML = '';
+  const ns = 'http://www.w3.org/2000/svg';
+  const L = data.seq.length;
+  const W = 900, x0 = 20, baseY = 172;
+  const step = L > 1 ? W / (L - 1) : 1;
+
+  const line = document.createElementNS(ns, 'line');
+  line.setAttribute('x1', x0); line.setAttribute('y1', baseY);
+  line.setAttribute('x2', x0 + W); line.setAttribute('y2', baseY);
+  line.setAttribute('stroke', '#333333'); line.setAttribute('stroke-width', '1.1');
+  svg.appendChild(line);
+
+  data.disrupted.forEach(([i, j]) => {
+    if (i >= L || j >= L) return;
+    const x1 = x0 + i * step, x2 = x0 + j * step;
+    const rx = (x2 - x1) / 2, ry = Math.min(150, Math.max(12, rx * 0.72));
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', `M ${x1} ${baseY} A ${rx} ${ry} 0 0 1 ${x2} ${baseY}`);
+    p.setAttribute('fill', 'none'); p.setAttribute('stroke', '#D55E00');
+    p.setAttribute('stroke-width', '1.4'); p.setAttribute('stroke-dasharray', '4 3');
+    svg.appendChild(p);
+  });
+
+  data.pairs.forEach(([i, j]) => {
+    const x1 = x0 + i * step, x2 = x0 + j * step;
+    const rx = (x2 - x1) / 2, ry = Math.min(150, Math.max(12, rx * 0.72));
+    const isGC = (data.seq[i] === 'G' && data.seq[j] === 'C') || (data.seq[i] === 'C' && data.seq[j] === 'G');
+    const p = document.createElementNS(ns, 'path');
+    p.setAttribute('d', `M ${x1} ${baseY} A ${rx} ${ry} 0 0 1 ${x2} ${baseY}`);
+    p.setAttribute('fill', 'none');
+    p.setAttribute('stroke', isGC ? '#0072B2' : '#7a7a7a');
+    p.setAttribute('stroke-opacity', isGC ? '0.85' : '0.55');
+    p.setAttribute('stroke-width', isGC ? '1.5' : '1.0');
+    svg.appendChild(p);
+  });
+
+  if (data.mutPos >= 0 && data.mutPos < L) {
+    const mx = x0 + data.mutPos * step;
+    const mc = document.createElementNS(ns, 'circle');
+    mc.setAttribute('cx', mx); mc.setAttribute('cy', baseY); mc.setAttribute('r', '4.5');
+    mc.setAttribute('fill', '#B8860B');
+    svg.appendChild(mc);
+    const mt = document.createElementNS(ns, 'text');
+    mt.setAttribute('x', mx); mt.setAttribute('y', baseY + 17);
+    mt.setAttribute('text-anchor', 'middle'); mt.setAttribute('font-family', 'Arial, Helvetica, sans-serif');
+    mt.setAttribute('fill', '#B8860B'); mt.setAttribute('font-size', '9.5'); mt.setAttribute('font-weight', 'bold');
+    mt.textContent = `pos ${data.mutPos + 1}`;
+    svg.appendChild(mt);
+  }
+}
+
+let rotX = 0.42, rotY = 0.58, isDrag = false, lastX = 0, lastY = 0, current3D = null;
+const canvas = document.getElementById('rna3d');
+const ctx = canvas.getContext('2d');
+
+function build3DCoords(data) {
+  const L = data.seq.length;
+  const pts = [];
+  const radius = 92;
+  const turns = Math.max(2.2, L / 18);
+  for (let i = 0; i < L; i++) {
+    const t = i / Math.max(1, L - 1);
+    const ang = t * Math.PI * 2 * turns;
+    const zWave = Math.sin(t * Math.PI * 2) * 30;
+    pts.push({
+      x: Math.cos(ang) * radius * (0.65 + 0.35 * Math.sin(t * Math.PI)),
+      y: (t - 0.5) * 185,
+      z: Math.sin(ang) * radius * (0.65 + 0.35 * Math.sin(t * Math.PI)) + zWave
+    });
+  }
+  return pts;
+}
+
+function project(p) {
+  const cosY = Math.cos(rotY), sinY = Math.sin(rotY);
+  const cosX = Math.cos(rotX), sinX = Math.sin(rotX);
+  let x = p.x * cosY - p.z * sinY;
+  let z = p.x * sinY + p.z * cosY;
+  let y = p.y * cosX - z * sinX;
+  z = p.y * sinX + z * cosX;
+  const scale = 320 / (380 + z);
+  return { x: canvas.width / 2 + x * scale, y: canvas.height / 2 + y * scale, z, scale };
+}
+
+function render3D() {
+  if (!current3D) return;
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  const pts3 = current3D.pts.map(project);
+
+  ctx.beginPath();
+  ctx.strokeStyle = '#c8c8c8';
+  ctx.lineWidth = 1.4;
+  pts3.forEach((p, i) => i === 0 ? ctx.moveTo(p.x, p.y) : ctx.lineTo(p.x, p.y));
+  ctx.stroke();
+
+  current3D.data.pairs.forEach(([i, j]) => {
+    const p1 = pts3[i], p2 = pts3[j];
+    const isGC = (current3D.data.seq[i] === 'G' && current3D.data.seq[j] === 'C') ||
+                 (current3D.data.seq[i] === 'C' && current3D.data.seq[j] === 'G');
+    ctx.beginPath();
+    ctx.strokeStyle = isGC ? 'rgba(0,114,178,0.82)' : 'rgba(110,110,110,0.52)';
+    ctx.lineWidth = isGC ? 1.8 : 1.1;
+    ctx.moveTo(p1.x, p1.y); ctx.lineTo(p2.x, p2.y);
+    ctx.stroke();
+  });
+
+  const order = pts3.map((p, i) => ({ p, i })).sort((a, b) => b.p.z - a.p.z);
+  order.forEach(({ p, i }) => {
+    const isMut = i === current3D.data.mutPos;
+    ctx.beginPath();
+    ctx.fillStyle = isMut ? '#B8860B' : (NT_FILL[current3D.data.seq[i]] || '#333');
+    ctx.arc(p.x, p.y, (isMut ? 6.0 : 2.9) * p.scale, 0, Math.PI * 2);
+    ctx.fill();
+  });
+}
+
+canvas.addEventListener('mousedown', e => { isDrag = true; lastX = e.clientX; lastY = e.clientY; });
+window.addEventListener('mouseup', () => isDrag = false);
+window.addEventListener('mousemove', e => {
+  if (!isDrag) return;
+  rotY += (e.clientX - lastX) * 0.01;
+  rotX += (e.clientY - lastY) * 0.01;
+  lastX = e.clientX; lastY = e.clientY;
+  render3D();
+});
+
+function setView(view) {
+  document.querySelectorAll('.tab').forEach(b => b.classList.toggle('active', b.dataset.view === view));
+  const data = getViewData(view);
+  draw2D(data);
+  drawArc(data);
+  current3D = { data, pts: build3DCoords(data) };
+  render3D();
+}
+
+document.querySelectorAll('.tab').forEach(btn => btn.addEventListener('click', () => setView(btn.dataset.view)));
+setView('hybrid');
+</script>
+</body>
+</html>

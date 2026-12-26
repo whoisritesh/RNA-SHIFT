@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>RNA-SHIFT Supplementary Reports</title>
+<style>
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #ffffff; color: #1a1a1a; padding: 40px 24px; margin: 0; line-height: 1.5;
+  }
+  .page { max-width: 980px; margin: 0 auto; }
+  h1 { font-size: 1.65rem; font-weight: normal; margin: 0 0 6px; }
+  p { font-family: Arial, Helvetica, sans-serif; font-size: 0.86rem; color: #555; margin: 0 0 20px; border-bottom: 2px solid #1a1a1a; padding-bottom: 12px; }
+  table {
+    width: 100%; border-collapse: collapse; font-family: Arial, Helvetica, sans-serif; font-size: 0.85rem;
+    border-top: 2px solid #1a1a1a; border-bottom: 1.5px solid #1a1a1a;
+  }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e6e6e6; }
+  th { font-weight: 700; border-bottom: 1px solid #1a1a1a; font-size: 0.78rem; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  a { color: #0072B2; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>RNA-SHIFT: Per-Sample Analysis Reports</h1>
+  <p>Supplementary HTML reports comparing <strong>RNAFM_Hybrid</strong> and <strong>RNAfold 2.8.0</strong> predictions with circular chord diagrams, 3D topological projections, and mutation perturbation metrics.</p>
+  <table>
+    <thead><tr><th>Sample ID</th><th>Type</th><th>Family</th><th class="num">Length (nt)</th><th class="num">Hybrid F1</th><th>Mutation Verdict</th></tr></thead>
+    <tbody>
+        <tr>
+          <td><a href="known_5S_rRNA_5S_rRNA-Acanthamoeba-castellanii-1.html">known_5S_rRNA_5S_rRNA-Acanthamoeba-castellanii-1</a></td>
+          <td>Known</td>
+          <td>5S_rRNA</td>
+          <td class="num">119</td>
+          <td class="num">0.8421</td>
+          <td>No detected structural change</td>
+        </tr>
+        <tr>
+          <td><a href="known_RNaseP_RNaseP-A.ambivalens.html">known_RNaseP_RNaseP-A.ambivalens</a></td>
+          <td>Known</td>
+          <td>RNaseP</td>
+          <td class="num">262</td>
+          <td class="num">0.4648</td>
+          <td>Extensive structural rearrangement</td>
+        </tr>
+        <tr>
+          <td><a href="known_tRNA_tRNA-tdbR00000001-Halobacterium_salinarum-2242-Ala-CGC.html">known_tRNA_tRNA-tdbR00000001-Halobacterium_salinarum-2242-Ala-CGC</a></td>
+          <td>Known</td>
+          <td>tRNA</td>
+          <td class="num">75</td>
+          <td class="num">0.9767</td>
+          <td>No detected structural change</td>
+        </tr>
+        <tr>
+          <td><a href="species_16S_rRNA_16S_rRNA-G.intestinalis_domain2.html">species_16S_rRNA_16S_rRNA-G.intestinalis_domain2</a></td>
+          <td>Known</td>
+          <td>16S_rRNA</td>
+          <td class="num">392</td>
+          <td class="num">0.1622</td>
+          <td>Extensive structural rearrangement</td>
+        </tr>
+        <tr>
+          <td><a href="species_23S_rRNA_23S_rRNA-H.pylori_domain4.html">species_23S_rRNA_23S_rRNA-H.pylori_domain4</a></td>
+          <td>Known</td>
+          <td>23S_rRNA</td>
+          <td class="num">337</td>
+          <td class="num">0.5833</td>
+          <td>Extensive structural rearrangement</td>
+        </tr>
+        <tr>
+          <td><a href="species_5S_rRNA_5S_rRNA-Leptospira-biflexa-1.html">species_5S_rRNA_5S_rRNA-Leptospira-biflexa-1</a></td>
+          <td>Known</td>
+          <td>5S_rRNA</td>
+          <td class="num">117</td>
+          <td class="num">0.8000</td>
+          <td>No detected structural change</td>
+        </tr>
+        <tr>
+          <td><a href="species_RNaseP_RNaseP-N.simplex.html">species_RNaseP_RNaseP-N.simplex</a></td>
+          <td>Known</td>
+          <td>RNaseP</td>
+          <td class="num">273</td>
+          <td class="num">0.9189</td>
+          <td>Local structural alteration</td>
+        </tr>
+        <tr>
+          <td><a href="species_SRP_SRP-Lyco.escu._Z29106.html">species_SRP_SRP-Lyco.escu._Z29106</a></td>
+          <td>Known</td>
+          <td>SRP</td>
+          <td class="num">302</td>
+          <td class="num">0.6996</td>
+          <td>Extensive structural rearrangement</td>
+        </tr>
+        <tr>
+          <td><a href="species_group_I_intron_group_I_intron-a.I1.e.L.dispersa.UNK.SSU.1516.html">species_group_I_intron_group_I_intron-a.I1.e.L.dispersa.UNK.SSU.1516</a></td>
+          <td>Known</td>
+          <td>group_I_intron</td>
+          <td class="num">240</td>
+          <td class="num">0.3918</td>
+          <td>Extensive structural rearrangement</td>
+        </tr>
+        <tr>
+          <td><a href="species_tRNA_tRNA-tdbR00000321-Saccharomyces_cerevisiae-4932-Pro-UGG.html">species_tRNA_tRNA-tdbR00000321-Saccharomyces_cerevisiae-4932-Pro-UGG</a></td>
+          <td>Known</td>
+          <td>tRNA</td>
+          <td class="num">75</td>
+          <td class="num">0.9268</td>
+          <td>No detected structural change</td>
+        </tr>
+        <tr>
+          <td><a href="species_telomerase_telomerase-AF221924.105-538.html">species_telomerase_telomerase-AF221924.105-538</a></td>
+          <td>Known</td>
+          <td>telomerase</td>
+          <td class="num">434</td>
+          <td class="num">0.3529</td>
+          <td>Extensive structural rearrangement</td>
+        </tr>
+        <tr>
+          <td><a href="species_tmRNA_tmRNA-Myco.geni._U39713_1-385.html">species_tmRNA_tmRNA-Myco.geni._U39713_1-385</a></td>
+          <td>Known</td>
+          <td>tmRNA</td>
+          <td class="num">385</td>
+          <td class="num">0.5787</td>
+          <td>Extensive structural rearrangement</td>
+        </tr>
+        <tr>
+          <td><a href="fungal_hairpin_Moryzae_like.html">fungal_hairpin_Moryzae_like</a></td>
+          <td>Unknown</td>
+          <td>Fungus (Magnaporthe motif)</td>
+          <td class="num">51</td>
+          <td class="num">—</td>
+          <td>Extensive structural rearrangement</td>
+        </tr>
+        <tr>
+          <td><a href="plant_miRNA_precursor_like.html">plant_miRNA_precursor_like</a></td>
+          <td>Unknown</td>
+          <td>Plant (Oryza pre-miRNA motif)</td>
+          <td class="num">58</td>
+          <td class="num">—</td>
+          <td>Extensive structural rearrangement</td>
+        </tr>
+        <tr>
+          <td><a href="unknown_hairpin_01.html">unknown_hairpin_01</a></td>
+          <td>Unknown</td>
+          <td>Synthetic Stem-Loop</td>
+          <td class="num">27</td>
+          <td class="num">—</td>
+          <td>Local structural alteration</td>
+        </tr>
+        <tr>
+          <td><a href="unknown_multiloop_02.html">unknown_multiloop_02</a></td>
+          <td>Unknown</td>
+          <td>Uncharacterized Motif</td>
+          <td class="num">76</td>
+          <td class="num">—</td>
+          <td>No detected structural change</td>
+        </tr>
+        <tr>
+          <td><a href="unknown_riboswitch_like_03.html">unknown_riboswitch_like_03</a></td>
+          <td>Unknown</td>
+          <td>Candidate Regulatory RNA</td>
+          <td class="num">60</td>
+          <td class="num">—</td>
+          <td>No detected structural change</td>
+        </tr>
+        <tr>
+          <td><a href="viral_stemloop_SARS_like.html">viral_stemloop_SARS_like</a></td>
+          <td>Unknown</td>
+          <td>Virus (Coronaviridae motif)</td>
+          <td class="num">58</td>
+          <td class="num">—</td>
+          <td>Extensive structural rearrangement</td>
+        </tr></tbody>
+  </table>
+</div>
+</body>
+</html>

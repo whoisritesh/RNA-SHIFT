@@ -1,0 +1,27 @@
+{
+  "n_mutations": 270,
+  "by_site_type": {
+    "ddg_kcal_mol": {
+      "paired": 1.0422,
+      "unpaired": -0.5889
+    },
+    "rnafold_jd": {
+      "paired": 0.3311,
+      "unpaired": 0.18
+    },
+    "cnn_jd": {
+      "paired": 0.132,
+      "unpaired": 0.1004
+    }
+  },
+  "cnn_label_counts": {
+    "Extensive structural rearrangement": 129,
+    "Local structural alteration": 82,
+    "No detected structural change": 59
+  },
+  "rnafold_label_counts": {
+    "Extensive structural rearrangement": 122,
+    "No detected structural change": 76,
+    "Local structural alteration": 72
+  }
+}

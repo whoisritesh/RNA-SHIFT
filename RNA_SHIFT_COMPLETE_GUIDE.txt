@@ -1,0 +1,150 @@
+================================================================================
+RNA-SHIFT: Hybrid Pretrained RNA Secondary Structure Prediction &
+In Silico Mutation Structural Shift Analysis Pipeline
+================================================================================
+Author      : Ritesh Kumar Padhan (GitHub: whoisritesh)
+Email       : iamrp15@gmail.com
+Directory   : /data/kanaka/ritesh/RNA-SHIFT
+Environment : Rootless micromamba (.venv, Python 3.11, PyTorch 2.16.0, CUDA 13.2)
+Date        : December 26, 2026
+
+--------------------------------------------------------------------------------
+1. PROJECT OVERVIEW & PROBLEM STATEMENT
+--------------------------------------------------------------------------------
+Problem Statement:
+Physics-based thermodynamic RNA folding tools (e.g., ViennaRNA/RNAfold) rely on
+nearest-neighbour energy parameters and minimum free-energy (MFE) dynamic
+programming. While accurate for small canonical motifs, they struggle with
+long-range interactions and often show reduced precision/recall across diverse
+biological families. Conversely, scratch neural networks lack evolutionary
+co-variation knowledge, especially for rare or long RNA families.
+
+What RNA-SHIFT Solves:
+RNA-SHIFT combines a frozen pretrained RNA foundation model (multimolecule/rnafm,
+12-layer Transformer, 640-dim embeddings) with a trainable 2D Dilated ResNet
+contact-map head to predict RNA secondary structures and quantify mutation-induced
+structural perturbations (ΔΔG vs. base-pair Jaccard distance) across kingdoms
+(Archaea, Bacteria, Fungi, Plants, Animals, Viruses).
+
+It outputs publication-grade, print-ready, self-contained HTML reports with:
+  - Interactive 2D circular base-pairing SVG diagram
+  - Draggable 3D topological projection (HTML5 Canvas)
+  - Linear 5' -> 3' arc diagram (stems, long-range pairs, disrupted pairs)
+  - Automated plain-English Structural Interpretation callout box
+
+--------------------------------------------------------------------------------
+2. SOFTWARE, FRAMEWORKS & TOOLS USED
+--------------------------------------------------------------------------------
+- Python 3.11 (rootless micromamba environment `.venv`)
+- PyTorch 2.16.0 + CUDA 13.2 (`PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True`)
+- multimolecule 0.3.0 (`RnaTokenizer`, `RnaFmModel` for `multimolecule/rnafm`)
+- transformers 5.27.1, huggingface-hub 2.8.0, safetensors 0.8.0
+- ViennaRNA (`RNA` Python binding, RNAfold 2.8.0) for MFE & ΔΔG calculation
+- pandas, numpy, pyarrow (Parquet), scipy, matplotlib, tqdm
+
+--------------------------------------------------------------------------------
+3. STEP-BY-STEP WORKFLOW & COMMANDS
+--------------------------------------------------------------------------------
+
+STEP A: Environment Setup & Fix (multimolecule + torchvision compatibility)
+  pip install --progress-bar on multimolecule tqdm
+  pip install --upgrade torchvision
+
+  Note: `multimolecule/rnafm` requires `RnaTokenizer` and `RnaFmModel` instead
+  of `AutoTokenizer`/`AutoModel`. Also, `torch.sigmoid(logits).float().cpu().numpy()`
+  is required before passing bfloat16 validation tensors to NumPy.
+
+STEP B: Smoke Test (Verify CUDA + RNA-FM shapes)
+  export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+  python3 src/models/train_hybrid_rnafm.py --smoke_test
+
+  Verified Output:
+  [SMOKE TEST OK] emb=(1, 20, 640) logits=(1, 20, 20) device=cuda
+
+STEP C: Phase 6 — Train RNAFM_Hybrid (12 epochs, batch_size=4)
+  nohup bash -c '
+    export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+    python3 -u src/models/train_hybrid_rnafm.py --epochs 12 --batch_size 4
+    python3 -u src/evaluation/compile_benchmark.py
+  ' > logs/phase6_rnafm_fixed.log 2>&1 &
+
+  Runtime: ~13 min/epoch (~2.5–3 hours total on shared GPU).
+
+STEP D: Phase 7 — Mutation Stress Test (270 single-point mutations)
+  python3 -u src/mutation/analyze_mutations.py
+
+  Verified Output:
+  {
+    "n_mutations": 270,
+    "by_site_type": {
+      "ddg_kcal_mol": { "paired": 1.0422, "unpaired": -0.5889 },
+      "rnafold_jd":   { "paired": 0.3311, "unpaired": 0.1800 },
+      "cnn_jd":       { "paired": 0.1320, "unpaired": 0.1004 }
+    },
+    "cnn_label_counts": {
+      "Extensive structural rearrangement": 129,
+      "Local structural alteration": 82,
+      "No detected structural change": 59
+    },
+    "rnafold_label_counts": {
+      "Extensive structural rearrangement": 122,
+      "No detected structural change": 76,
+      "Local structural alteration": 72
+    }
+  }
+
+STEP E: Phase 8 — Final 5-Model Benchmark Compilation
+  python3 -u src/evaluation/compile_benchmark.py
+
+  Verified Output (results/benchmarks/final_model_comparison.csv):
+          Model  test_sim_F1  test_sim_MCC  archiveii_F1  archiveii_MCC  archiveii_Prec  archiveii_Rec
+   RNAFM_Hybrid       0.7875        0.7907        0.7441         0.7476          0.7324         0.7732
+         2D_CNN       0.7546        0.7607        0.7164         0.7202          0.7137         0.7382
+    Transformer       0.7320        0.7380        0.6943         0.6962          0.6717         0.7284
+         BiLSTM       0.7313        0.7370        0.6941         0.6970          0.6961         0.7076
+  RNAfold_2.8.0       0.5697        0.5751        0.5793         0.5794          0.5527         0.6131
+
+  Per-Family ArchiveII Breakdown (results/benchmarks/per_family_comparison.csv):
+          Family     n  RNAfold_F1  2D_CNN_F1  RNAFM_Hybrid_F1  Gain_vs_CNN
+        16S_rRNA    67      0.5341     0.5171           0.5936       0.0766
+        23S_rRNA    15      0.6938     0.4086           0.4838       0.0752
+         5S_rRNA  1147      0.6083     0.7969           0.8347       0.0378
+          RNaseP   429      0.5268     0.7350           0.7478       0.0128
+             SRP   694      0.5970     0.6217           0.6155      -0.0062
+  group_I_intron    71      0.5401     0.4022           0.4355       0.0333
+            tRNA   492      0.6811     0.9225           0.9425       0.0200
+      telomerase    35      0.4649     0.2542           0.2187      -0.0355
+           tmRNA   404      0.4184     0.5193           0.5967       0.0774
+
+STEP F: Generate Publication-Grade HTML Reports (Known + Unknown + Custom)
+  micromamba activate .venv
+  export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+
+  # Default suite (3 known + 3 unknown examples)
+  python3 src/evaluation/predict_and_report.py
+
+  # Cross-species & all-family verification suite
+  python3 src/evaluation/cross_species_test.py
+
+  # Any custom RNA sequence (keep <= 510 nt; mut_pos is 0-based)
+  python3 src/evaluation/predict_and_report.py \
+    --input_id my_sample \
+    --sequence "GGGCCUUCGGGCCUUCGGCCCGAAGGC" \
+    --mut_pos 4
+
+  Outputs saved in: results/reports/<sample_id>.html and results/reports/index.html
+  (18 total reports: 12 Known across all 9 ArchiveII families + 6 Unknown motifs)
+
+--------------------------------------------------------------------------------
+4. KEY SCIENTIFIC FINDINGS & LIMITATIONS
+--------------------------------------------------------------------------------
+1. RNAFM_Hybrid achieves +0.2178 F1 on bpRNA test_sim and +0.1648 F1 on
+   ArchiveII over RNAfold 2.8.0, and +0.0329 / +0.0277 F1 over 2D_CNN.
+2. Largest evolutionary gains occur on long/hard families: tmRNA (+0.0774),
+   16S_rRNA (+0.0766, surpassing RNAfold), and 23S_rRNA (+0.0752).
+3. Canonical families approach ceiling accuracy: tRNA (0.9425 F1) and
+   5S_rRNA (0.8347 F1).
+4. Rare pseudoknot-rich outliers (telomerase, n=35) still favour physics-based
+   RNAfold (0.4649 vs 0.2187), making dual-model reporting essential.
+5. In JupyterLab, click "Trust HTML" to enable the interactive JS visualizations.
+================================================================================
